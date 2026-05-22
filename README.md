@@ -7,9 +7,9 @@ El proyecto analiza la relación entre el crecimiento de Airbnb y la evolución 
 del alquiler residencial en los distritos de Madrid, combinando técnicas de Big Data,
 Visual Analytics y modelado estadístico.
 
----
-
 ## Estructura del proyecto
+
+````
 tfm_finalCode/
 ├── Datos/
 │   └── DatosDeAlquilerResidencial/     # Datos del índice estatal de alquiler por distritos
@@ -26,9 +26,7 @@ tfm_finalCode/
 ├── modeloestadistico.ipynb             # Modelo estadístico inicial
 ├── modeloestadistico_completo.ipynb    # Modelo ampliado con todas las variables
 └── modeloestadistico_completo_2.ipynb  # Versión refinada del modelo completo
-
----
-
+````
 ## Fuentes de datos
 
 - **Índice Estatal de Alquiler** — datos oficiales de precios de alquiler residencial por distritos de Madrid (Ministerio de Transportes, Movilidad y Agenda Urbana)
